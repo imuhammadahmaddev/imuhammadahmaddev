@@ -40,7 +40,6 @@
 
 | Project | What it is | Stack |
 | --- | --- | --- |
-| 💌 **[HugWall](https://hug-wall.vercel.app)** | Group-card web app — everyone signs one card, shared in a single link, with sealed messages and paid unlocks | Next.js · TypeScript · Supabase |
 | 🎬 **[Capital Media Club](https://capitalmediaclub.com)** | Campus media club platform with a member team portal, availability system, and an AI chatbot | Next.js · TypeScript · Supabase · OpenAI |
 | 🧮 **[One Calculator](https://www.onecalculator.net)** | 191 free online calculators, built for search traffic and speed | Astro · TypeScript |
 | ☁️ **[AWS Student Builder Group CUST](https://awssbgcust.page)** | Community website for the AWS Student Builder Group at my university | JavaScript |
