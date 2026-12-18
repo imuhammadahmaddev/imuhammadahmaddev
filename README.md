@@ -60,12 +60,9 @@ I build and ship **full-stack web products** - from database schema to deployed 
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=imuhammadahmaddev&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=imuhammadahmaddev&layout=compact&theme=tokyonight&hide_border=true" />
+<img width="640" src="https://github-readme-stats.vercel.app/api?username=imuhammadahmaddev&show_icons=true&hide_border=true&hide_rank=true&include_all_commits=true&bg_color=0f0c29&title_color=a78bfa&text_color=e6e4ff&icon_color=7c5cfc" />
 
-<img src="https://streak-stats.demolab.com?user=imuhammadahmaddev&theme=tokyonight&hide_border=true" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=imuhammadahmaddev&theme=tokyo-night&hide_border=true&area=true" width="100%" />
+<img width="640" src="https://streak-stats.demolab.com?user=imuhammadahmaddev&hide_border=true&background=0f0c29&stroke=7c5cfc&ring=a78bfa&fire=a78bfa&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=a78bfa&sideLabels=a78bfa&dates=9d97c7" />
 
 </div>
 
