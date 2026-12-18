@@ -46,7 +46,7 @@ I build and ship **full-stack web products** - from database schema to deployed 
 
 | Project | What it is | Stack | |
 | --- | --- | --- | --- |
-| <img src="https://capitalmediaclub.com/cmc-logo.png" width="30" alt="Capital Media Club logo" /> **[Capital Media Club](https://capitalmediaclub.com)** | Campus media club platform with a member team portal, availability system, and an AI chatbot | Next.js · TypeScript · Supabase · OpenAI | ![Live](https://img.shields.io/badge/Live-22c55e?style=flat-square) |
+| <img src="https://capitalmediaclub.com/cmc-logo.png" height="34" alt="Capital Media Club logo" /> **[Capital Media Club](https://capitalmediaclub.com)** | Campus media club platform with a member team portal, availability system, and an AI chatbot | Next.js · TypeScript · Supabase · OpenAI | ![Live](https://img.shields.io/badge/Live-22c55e?style=flat-square) |
 | <img src="https://www.onecalculator.net/favicon-192.png" width="30" alt="One Calculator logo" /> **[One Calculator](https://www.onecalculator.net)** | 191 free online calculators, built for search traffic and speed | Astro · TypeScript | ![Live](https://img.shields.io/badge/Live-22c55e?style=flat-square) |
 | <img src="https://awssbgcust.page/brand-mark.svg" width="30" alt="AWS Student Builder Group CUST logo" /> **[AWS Student Builder Group CUST](https://awssbgcust.page)** | Community website for the AWS Student Builder Group at my university, where I serve as Tech Lead | JavaScript | ![Live](https://img.shields.io/badge/Live-22c55e?style=flat-square) |
 
