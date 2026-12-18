@@ -2,7 +2,7 @@
 
 <img src="./header.png" width="100%" alt="Muhammad Ahmad - Full-Stack Web Developer" />
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=21&pause=1000&color=7C5CFC&center=true&vCenter=true&width=640&lines=I+build+web+apps+people+actually+use;React+%2B+TypeScript+%2B+Node.js;Preparing+for+GSoC+2027;Learning+Python%2C+one+contribution+at+a+time)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=21&pause=1000&color=7C5CFC&center=true&vCenter=true&width=640&lines=I+build+web+apps+people+actually+use;React+%2B+TypeScript+%2B+Node.js;Preparing+for+GSoC+2027;Machine+Learning+%2B+Fine-tuning+AI+models;Learning+Python%2C+one+contribution+at+a+time)](https://git.io/typing-svg)
 
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/imuhammadahmad.dev/)
 [![X](https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/muhammadxahmad)
@@ -21,11 +21,11 @@ const muhammad = {
   stack: ["React", "TypeScript", "Next.js", "Node.js", "Supabase"],
   learning: ["Python", "APIs & testing", "Open source"],
   goal2027: "Google Summer of Code",
-  interests: ["AI tooling", "MCP", "Developer experience"],
+  interests: ["Machine Learning", "Fine-tuning AI models", "AI tooling", "MCP"],
 };
 ```
 
-I build and ship **full-stack web products** - from database schema to deployed UI - and I'm now starting my open-source journey in preparation for **GSoC 2027**, learning **Python** alongside my main stack.
+I build and ship **full-stack web products** - from database schema to deployed UI - and I'm now starting my open-source journey in preparation for **GSoC 2027**, learning **Python** alongside my main stack. My interests include **Machine Learning** and **fine-tuning AI models**.
 
 ## Tech stack
 
