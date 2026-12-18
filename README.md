@@ -16,6 +16,7 @@
 ```typescript
 const muhammad = {
   role: "Full-Stack Web Developer",
+  community: "Tech Lead - AWS Student Builder Group CUST",
   education: "BCS, 3rd semester @ CUST, Islamabad",
   stack: ["React", "TypeScript", "Next.js", "Node.js", "Supabase"],
   learning: ["Python", "APIs & testing", "Open source"],
@@ -47,7 +48,7 @@ I build and ship **full-stack web products** - from database schema to deployed 
 | --- | --- | --- | --- |
 | 🎬 **[Capital Media Club](https://capitalmediaclub.com)** | Campus media club platform with a member team portal, availability system, and an AI chatbot | Next.js · TypeScript · Supabase · OpenAI | ![Live](https://img.shields.io/badge/Live-22c55e?style=flat-square) |
 | 🧮 **[One Calculator](https://www.onecalculator.net)** | 191 free online calculators, built for search traffic and speed | Astro · TypeScript | ![Live](https://img.shields.io/badge/Live-22c55e?style=flat-square) |
-| ☁️ **[AWS Student Builder Group CUST](https://awssbgcust.page)** | Community website for the AWS Student Builder Group at my university | JavaScript | ![Live](https://img.shields.io/badge/Live-22c55e?style=flat-square) |
+| ☁️ **[AWS Student Builder Group CUST](https://awssbgcust.page)** | Community website for the AWS Student Builder Group at my university, where I serve as Tech Lead | JavaScript | ![Live](https://img.shields.io/badge/Live-22c55e?style=flat-square) |
 
 ## Currently
 
